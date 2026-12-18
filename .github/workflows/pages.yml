@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
-      - uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v6
       - name: Check PDF renderer
         run: |
           if ! command -v pdftoppm >/dev/null 2>&1; then
@@ -34,7 +34,7 @@ jobs:
         run: |
           node build.mjs
           node check.mjs
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
   deploy:
@@ -49,4 +49,4 @@ jobs:
     steps:
       - name: Publish
         id: release
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
