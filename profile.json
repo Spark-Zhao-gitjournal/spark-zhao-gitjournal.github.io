@@ -1,0 +1,87 @@
+{
+  "site": "https://spark-zhao-gitjournal.github.io/",
+  "name": ["Enze Zhao", "赵恩泽"],
+  "position": ["Ph.D. Student in Mathematics", "数学系博士研究生"],
+  "university": ["The Chinese University of Hong Kong", "香港中文大学"],
+  "department": "https://www.math.cuhk.edu.hk/",
+  "advisor": "https://www.math.cuhk.edu.hk/~zou/",
+  "undergrad": "https://www.utsc.utoronto.ca/",
+  "email": "ezzhao@math.cuhk.edu.hk",
+  "github": "https://github.com/Spark-Zhao-gitjournal",
+  "linkedin": "https://www.linkedin.com/in/enze-zhao-085857346/",
+  "portrait": "assets/enze-zhao.webp",
+  "cv": "assets/Enze-Zhao-CV.pdf",
+  "intro": [
+    [
+      "My advisor is [Prof. Jun Zou](advisor). I’m interested in inverse problems and how we can combine numerical methods and machine learning to recover physical quantities from indirect measurements.",
+      "我的导师是[邹军教授](advisor)。我对反问题感兴趣，尤其关注如何结合数值方法和机器学习，从间接观测中反推出未知的物理量。"
+    ],
+    [
+      "I earned my Honours BSc with Distinction from the [University of Toronto](undergrad) in 2026, specializing in statistics with a focus on machine learning and data mining.",
+      "我于 2026 年毕业于[多伦多大学](undergrad)，获荣誉理学学士学位（With Distinction），主修统计学，方向为统计机器学习与数据挖掘。"
+    ]
+  ],
+  "interests": [
+    {
+      "graphic": "inverse",
+      "title": ["Inverse Problems", "反问题"],
+      "summary": ["How much can we infer about a hidden source from a few noisy measurements?", "只有少量带噪声的观测数据时，我们能推断出多少关于未知源的信息？"],
+      "detail": ["Imagine measuring the temperature along the boundary of a plate. I’m interested in when those readings can reveal where the plate was heated, and how measurement errors affect the answer.", "假设只能测量一块薄板边缘的温度。我关心的是，在什么条件下可以据此推断加热的位置，以及测量误差会怎样影响这一推断。"]
+    },
+    {
+      "graphic": "pde",
+      "title": ["Numerical PDEs", "偏微分方程数值解"],
+      "summary": ["How can we approximate waves and diffusion accurately with a finite number of calculations?", "如何用有限的计算量准确模拟波的传播与热量的扩散？"],
+      "detail": ["A computer represents a continuous field by a finite set of values. I want to understand how the mesh and time step affect the accuracy, stability and cost of that approximation.", "计算机只能用有限个数值来表示连续的场。我想了解网格大小与时间步长如何影响数值解的精度、稳定性和计算成本。"]
+    },
+    {
+      "graphic": "learning",
+      "title": ["Scientific Machine Learning", "科学机器学习"],
+      "summary": ["How can physical laws guide models that learn from simulations and observations?", "如何用物理规律指导模型从数值模拟和观测数据中学习？"],
+      "detail": ["One example is learning a map from a material’s properties to a solution of a differential equation. I’m curious about when a learned map remains accurate for materials outside the training set.", "例如，我们可以让模型学习从材料参数到微分方程解的映射。我好奇的是，遇到训练集之外的材料时，这种映射在什么条件下仍然准确。"]
+    },
+    {
+      "graphic": "imaging",
+      "title": ["Computational Imaging", "计算成像"],
+      "summary": ["How can algorithms reconstruct an image from incomplete or blurred measurements?", "如何从不完整或模糊的观测中重建图像？"],
+      "detail": ["Deblurring an image can also amplify noise. I’m interested in how a model of the imaging process can help distinguish fine structures from artifacts introduced by reconstruction.", "图像去模糊也可能放大噪声。我想了解如何利用成像过程的数学模型，区分真实的细微结构和重建产生的伪影。"]
+    }
+  ],
+  "projects": [
+    {
+      "date": ["Mar – Aug 2026", "2026 年 3–8 月"],
+      "kind": ["Research assistant", "研究助理"],
+      "title": ["Molecular Structure Prediction from Mass Spectra", "从质谱数据预测分子结构"],
+      "context": ["HKUST (Guangzhou) · Supervised by Prof. Jun Xia", "香港科技大学（广州） · 导师 Jun Xia 教授"],
+      "summary": ["I reviewed methods for predicting molecular structures from mass spectra and began reproducing published results. I examined potential data leakage and how exact-match scoring can overlook chemically similar predictions.", "我调研了从质谱数据预测分子结构的方法，并尝试复现已有研究。我重点考察了潜在的数据泄漏问题，以及只统计完全匹配时，结构相近的预测为何容易被忽略。"]
+    },
+    {
+      "date": ["2026", "2026 年"],
+      "kind": ["Course project", "课程项目"],
+      "title": ["Beyond Simple Averaging: Robust Model Merging", "超越简单平均的稳健模型合并方法"],
+      "context": ["University of Toronto · STAD68", "多伦多大学 · STAD68"],
+      "summary": ["I compared mean, coordinate-wise median and TIES merging. In a three-model Mistral 7B experiment, median merging reduced WikiText-2 perplexity from 5.25 to 5.09. Tests on BERT showed where the approach breaks down as models diverge.", "我比较了均值、逐坐标中位数与 TIES 等模型合并方法。在合并三个 Mistral 7B 模型的实验中，中位数法将 WikiText-2 上的困惑度从 5.25 降至 5.09。BERT 实验进一步展示了模型差异增大时这一方法的局限。"],
+      "link": "https://github.com/Spark-Zhao-gitjournal/zero-shot-model-merging-median",
+      "label": ["Code and notebooks", "代码与实验笔记"]
+    },
+    {
+      "date": ["Mar 2025", "2025 年 3 月"],
+      "kind": ["Team project", "小组项目"],
+      "title": ["Wisconsin Breast Cancer Data Analysis", "威斯康星乳腺癌数据分析"],
+      "context": ["University of Toronto · STAC58 Bayesian Statistics", "多伦多大学 · STAC58 贝叶斯统计"],
+      "summary": ["Our team compared frequentist and Bayesian logistic regression for tumor classification. We evaluated accuracy, sensitivity and specificity, and checked the Bayesian model using MCMC diagnostics and posterior predictive checks.", "我们比较了频率学派与贝叶斯逻辑回归对肿瘤的分类表现。除准确率、灵敏度和特异度外，我们还用 MCMC 诊断及后验预测检验评估贝叶斯模型。"],
+      "link": "https://github.com/Spark-Zhao-gitjournal/breast-cancer-logistic-vs-bayesian",
+      "label": ["Report and slides", "报告与演示文稿"]
+    }
+  ],
+  "teaching": [
+    {
+      "date": ["Fall 2026", "2026 年秋季"],
+      "kind": ["Teaching assistant", "助教"],
+      "course": ["MATH1010G · University Mathematics", "MATH1010G · 大学数学"],
+      "context": ["Department of Mathematics, The Chinese University of Hong Kong", "香港中文大学数学系"],
+      "summary": ["I led tutorials on mathematical induction, limits, continuity and differentiation. We worked through examples and discussed how to choose the next step in a proof.", "我在习题课上讲解数学归纳法、极限、连续性与求导等内容，通过具体例题和同学们讨论如何找到证明的下一步。"]
+    }
+  ],
+  "publications": []
+}
