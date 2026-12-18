@@ -1,0 +1,2 @@
+Inter and Newsreader are hosted locally under the SIL Open Font License.
+See inter-LICENSE.txt and newsreader-LICENSE.txt for the corresponding licenses.
